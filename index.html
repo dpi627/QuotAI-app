@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="dark">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+		<link rel="icon" type="image/png" href="/QuotAI-app/brand-mark.png" />
+
+		<title>QuotAI：把 AI 用量放上 Windows 工作列</title>
+		<meta
+			name="description"
+			content="QuotAI 是 Windows 桌面工具，把 Claude Code、Codex、GitHub Copilot 與 Antigravity 的官方用量與重置時間放在工作列、小視窗與配額牆。資料留在自己的電腦。"
+		/>
+		<meta name="color-scheme" content="dark light" />
+
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="QuotAI：把 AI 用量放上 Windows 工作列" />
+		<meta property="og:description" content="現在，還能用哪個 AI？看一眼工作列就知道。" />
+		<meta property="og:image" content="/QuotAI-app/og-cover.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
+
+		<!-- 第一次繪製前就定好主題，選過淺色的訪客才不會先閃一下深色。 -->
+		<script>
+			try {
+				if (localStorage.getItem('quotai_landing_theme') === 'light')
+					document.documentElement.dataset.theme = 'light';
+			} catch {}
+		</script>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap"
+			rel="stylesheet"
+		/>
+		<script type="module" crossorigin src="/QuotAI-app/assets/index-CDSYIbRx.js"></script>
+		<link rel="stylesheet" crossorigin href="/QuotAI-app/assets/index-B7d7KdPm.css">
+	</head>
+	<body>
+		<div id="quotai-landing"></div>
+		<noscript>
+			<p>
+				QuotAI 把 Claude Code、Codex、GitHub Copilot 與 Antigravity 的用量放上 Windows
+				工作列。這個頁面需要 JavaScript 才能顯示。
+			</p>
+		</noscript>
+	</body>
+</html>
